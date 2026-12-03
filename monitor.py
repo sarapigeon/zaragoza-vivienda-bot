@@ -51,6 +51,8 @@ KEYWORDS = [
     "actur",
     "maría zambrano",
     "maria zambrano",
+    "santa isabel",
+    "la jota",
     "608 viviendas",
     "alquiler asequible",
     "vivienda asequible",
