@@ -18,31 +18,31 @@ SOURCES = [
     {
         "name": "Ayuntamiento — promoción Actur/Valdespartera",
         "url": "https://www.zaragoza.es/sede/servicio/noticia/341908",
-        "always_notify": False,
+        "always_notify": True,
         "parser": "zaragoza_news",
     },
     {
         "name": "Zaragoza Vivienda",
         "url": "https://www.zaragozavivienda.es/",
-        "always_notify": False,
+        "always_notify": True,
         "parser": "generic",
     },
     {
         "name": "Alquiler Asequible Zaragoza",
         "url": "https://alquilerasequiblezaragoza.com/",
-        "always_notify": False,
+        "always_notify": True,
         "parser": "generic",
     },
     {
         "name": "Ayuntamiento — Vivienda Joven",
         "url": "https://www.zaragoza.es/sede/portal/juventud/vivienda/",
-        "always_notify": False,
+        "always_notify": True,
         "parser": "generic",
     },
     {
         "name": "Suelo y Vivienda de Aragón",
         "url": "https://svaragon.com/",
-        "always_notify": False,
+        "always_notify": True,
         "parser": "generic",
     },
 ]
