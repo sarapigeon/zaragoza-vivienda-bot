@@ -32,7 +32,7 @@
     }
   },
   "note": "Se rellena automáticamente en la primera ejecución. No contiene secretos.",
-  "last_run_utc": "2026-12-21T10:51:52.951654+00:00",
-  "last_notifications": 1,
-  "last_failures": 0
+  "last_run_utc": "2026-12-21T20:19:42.163649+00:00",
+  "last_notifications": 0,
+  "last_failures": 1
 }
